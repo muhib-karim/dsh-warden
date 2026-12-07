@@ -1,0 +1,21 @@
+[Unit]
+Description=DeepSeek Harness web (profile: web)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+Environment=HOME=/home/ubuntu
+Environment=XDG_RUNTIME_DIR=/run/user/1000
+Environment=DSH_HOME=/home/ubuntu/.dsh
+ExecStart=/usr/bin/node /usr/lib/node_modules/@deepseek-ai/dsh/lib/bin.js web --host 127.0.0.1 --port 43391 --no-open
+Restart=always
+RestartSec=5
+MemoryHigh=6442450944
+KillSignal=SIGTERM
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

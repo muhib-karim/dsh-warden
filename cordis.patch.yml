@@ -1,0 +1,11 @@
+# dsh-warden bundle: mounts the MCP server (bus + VM ops tools) into the profile.
+- insert:
+    - id: warden
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: warden
+        transport: stdio
+        command: /usr/bin/node
+        args:
+          - /home/ubuntu/.dsh/plugins-local/dsh-warden/server.mjs
+        failOnStartupError: false
