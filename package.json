@@ -4,34 +4,16 @@
   "private": true,
   "type": "module",
   "description": "Cross-session bus, VM health, disk hygiene and survival tooling for self-hosted DeepSeek Harness",
+  "engines": {
+    "dsh": ">=0.2.2-rc.1"
+  },
   "exports": {
     "./server.mjs": "./server.mjs",
     "./cordis.patch.yml": "./cordis.patch.yml"
   },
-  "files": [
-    "cordis.patch.yml",
-    "server.mjs",
-    "scripts",
-    "README.md"
-  ],
-  "bin": {
-    "dsh-warden": "./server.mjs"
-  },
-  "dsh": {
-    "bundle": {
-      "patch": "./cordis.patch.yml"
-    }
-  },
-  "keywords": [
-    "dsh",
-    "deepseek-harness",
-    "mcp",
-    "self-hosted",
-    "ops",
-    "vm"
-  ],
-  "license": "MIT",
-  "engines": {
-    "dsh": ">=0.2.2-rc.1"
-  }
+  "files": ["cordis.patch.yml", "server.mjs", "scripts", "README.md"],
+  "bin": { "dsh-warden": "./server.mjs" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "keywords": ["dsh", "deepseek-harness", "mcp", "self-hosted", "ops", "vm"],
+  "license": "MIT"
 }
