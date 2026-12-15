@@ -1,19 +1,45 @@
 {
   "name": "dsh-warden",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "Cross-session bus, VM health, disk hygiene and survival tooling for self-hosted DeepSeek Harness",
   "engines": {
+    "node": ">=20.0.0",
     "dsh": ">=0.2.2-rc.1"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:js": "DSH_WARDEN_ENGINE=js node --test test/*.test.mjs",
+    "build:rust": "cargo build --release --manifest-path rust/warden-fast/Cargo.toml && cp rust/warden-fast/target/release/libwarden_fast.so rust/warden-fast/warden_fast.node",
+    "test:rust": "cargo test --release --manifest-path rust/warden-fast/Cargo.toml && cargo clippy --all-targets --manifest-path rust/warden-fast/Cargo.toml -- -D warnings",
+    "bench": "node benchmarks/bench_rust_accel.mjs"
   },
   "exports": {
     "./server.mjs": "./server.mjs",
+    "./lib/bus.mjs": "./lib/bus.mjs",
+    "./lib/vm.mjs": "./lib/vm.mjs",
+    "./lib/native.mjs": "./lib/native.mjs",
     "./cordis.patch.yml": "./cordis.patch.yml"
   },
-  "files": ["cordis.patch.yml", "server.mjs", "scripts", "README.md"],
-  "bin": { "dsh-warden": "./server.mjs" },
-  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
-  "keywords": ["dsh", "deepseek-harness", "mcp", "self-hosted", "ops", "vm"],
+  "files": [
+    "cordis.patch.yml",
+    "server.mjs",
+    "lib",
+    "scripts",
+    "rust/warden-fast/Cargo.toml",
+    "rust/warden-fast/build.rs",
+    "rust/warden-fast/src",
+    "README.md"
+  ],
+  "bin": {
+    "dsh-warden": "./server.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": ["dsh", "deepseek-harness", "mcp", "self-hosted", "ops", "vm", "rust", "napi"],
   "license": "MIT"
 }
