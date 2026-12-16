@@ -1,6 +1,9 @@
 # dsh-warden
 
 <p align="center">
+  <a href="https://github.com/muhib-karim/dsh-warden/releases"><img src="https://img.shields.io/github/downloads/muhib-karim/dsh-warden/total?style=for-the-badge&color=22C55E&label=Total%20Downloads" alt="Total Downloads"></a>
+  <a href="https://github.com/muhib-karim/dsh-warden/releases/latest"><img src="https://img.shields.io/github/v/release/muhib-karim/dsh-warden?style=for-the-badge&color=F6B13E&label=Release" alt="Latest Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/muhib-karim/dsh-warden?style=for-the-badge&color=A78BFA&label=License" alt="License: MIT"></a>
   <a href="https://github.com/muhib-karim/dsh-warden/stargazers"><img src="https://img.shields.io/github/stars/muhib-karim/dsh-warden?style=for-the-badge&color=FBBF24&label=Stars" alt="GitHub Stars"></a>
   <a href="https://github.com/muhib-karim/dsh-warden/network/members"><img src="https://img.shields.io/github/forks/muhib-karim/dsh-warden?style=for-the-badge&color=38BDF8&label=Forks" alt="GitHub Forks"></a>
   <a href="https://buymeacoffee.com/muhib.karim"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=071222&labelColor=0B192E" alt="Buy Me a Coffee"></a>
@@ -106,6 +109,15 @@ npm run test:rust   # cargo test --release + cargo clippy --all-targets -- -D wa
 
 Logs: `/var/log/dsh-hygiene.log`, `/var/log/dsh-idle-reap.log`.
 
+<p align="center">
+  <a href="https://buymeacoffee.com/muhib.karim" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="48">
+  </a>
+</p>
+## Requirements
+
+Linux with systemd, Node 20+, DSH installed globally (`/usr/lib/node_modules/@deepseek-ai/dsh`),
+passwordless `sudo` for the tool triggers (or run sweeps manually from cron instead). Optional Rust 1.75+ toolchain to compile `rust/warden-fast`.
 
 ## Support
 
@@ -117,9 +129,7 @@ Logs: `/var/log/dsh-hygiene.log`, `/var/log/dsh-idle-reap.log`.
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="48">
   </a>
 </p>
-## Requirements
 
-Linux with systemd, Node 20+, DSH installed globally (`/usr/lib/node_modules/@deepseek-ai/dsh`),
-passwordless `sudo` for the tool triggers (or run sweeps manually from cron instead). Optional Rust 1.75+ toolchain to compile `rust/warden-fast`.
+## License
 
-MIT.
+MIT © 2026 muhib-karim
