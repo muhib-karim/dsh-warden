@@ -1,12 +1,32 @@
 {
   "name": "dsh-warden",
-  "version": "0.2.0",
-  "private": true,
+  "version": "0.3.0",
   "type": "module",
-  "description": "Cross-session bus, VM health, disk hygiene and survival tooling for self-hosted DeepSeek Harness",
+  "main": "./lib/plugin.mjs",
+  "description": "Cross-session bus, VM health, disk hygiene, survival tooling, and native DSH Go dashboard for self-hosted DeepSeek Harness",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/muhib-karim/dsh-warden.git"
+  },
+  "homepage": "https://github.com/muhib-karim/dsh-warden#readme",
+  "bugs": {
+    "url": "https://github.com/muhib-karim/dsh-warden/issues"
+  },
   "engines": {
     "node": ">=20.0.0",
-    "dsh": ">=0.2.2-rc.1"
+    "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
   },
   "scripts": {
     "test": "node --test test/*.test.mjs",
@@ -16,7 +36,10 @@
     "bench": "node benchmarks/bench_rust_accel.mjs"
   },
   "exports": {
+    ".": "./lib/plugin.mjs",
     "./server.mjs": "./server.mjs",
+    "./lib/plugin.mjs": "./lib/plugin.mjs",
+    "./lib/dshgo-view.mjs": "./lib/dshgo-view.mjs",
     "./lib/bus.mjs": "./lib/bus.mjs",
     "./lib/vm.mjs": "./lib/vm.mjs",
     "./lib/native.mjs": "./lib/native.mjs",
@@ -30,7 +53,8 @@
     "rust/warden-fast/Cargo.toml",
     "rust/warden-fast/build.rs",
     "rust/warden-fast/src",
-    "README.md"
+    "README.md",
+    "CHANGELOG.md"
   ],
   "bin": {
     "dsh-warden": "./server.mjs"
@@ -40,6 +64,60 @@
       "patch": "./cordis.patch.yml"
     }
   },
-  "keywords": ["dsh", "deepseek-harness", "mcp", "self-hosted", "ops", "vm", "rust", "napi"],
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "主机守卫",
+      "en": "VM Warden"
+    },
+    "icon": "server",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "warden-strip",
+          "icon": "server",
+          "panel": "warden-dash"
+        }
+      ],
+      "composer.tools": [
+        {
+          "id": "open-warden",
+          "label": {
+            "zh": "守卫",
+            "en": "Warden"
+          },
+          "icon": "server",
+          "panel": "warden-dash"
+        }
+      ],
+      "panels": [
+        {
+          "id": "warden-dash",
+          "title": {
+            "zh": "主机与总线",
+            "en": "VM & Bus"
+          },
+          "icon": "server",
+          "placement": [
+            "chat.panel",
+            "session.tab",
+            "features",
+            "plugin"
+          ]
+        }
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-go",
+    "deepseek-harness",
+    "mcp",
+    "self-hosted",
+    "ops",
+    "vm",
+    "rust",
+    "napi"
+  ],
   "license": "MIT"
 }

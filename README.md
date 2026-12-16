@@ -27,8 +27,8 @@ the box swaps itself to death, dev caches eat the disk, and nothing can talk to 
 # 1. survival layer (systemd unit, timers, scripts, sysctls)
 sudo DSH_USER=$USER scripts/install.sh
 
-# 2. the MCP tools (bus + vm_*)
-dsh plugin --profile web add dsh-warden
+# 2. Install as a native DSH / DSH Go 2.0 plugin (registers tools + mobile VM/Bus dashboard)
+dsh plugin --profile web add github:muhib-karim/dsh-warden
 
 # 3. optional: build native Rust N-API accelerator (falls back transparently to pure Node.js)
 npm run build:rust

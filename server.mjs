@@ -17,7 +17,7 @@ import { activeEngineName } from './lib/native.mjs'
 import { getVmStatus, resolveSafeScript, runFile, validateIdleHours } from './lib/vm.mjs'
 
 export const PROTOCOL = '2024-11-05'
-export const VERSION = '0.2.0'
+export const VERSION = '0.3.0'
 
 export const TOOLS = [
   {
