@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="docs/assets/brand/banner.svg" alt="dsh-warden banner" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/assets/brand/logo.svg" alt="dsh-warden logo" width="64" height="64">
+</p>
+
 # dsh-warden
 
 <p align="center">
