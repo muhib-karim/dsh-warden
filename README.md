@@ -1,12 +1,12 @@
 # dsh-warden
 
 <p align="center">
-  <a href="https://github.com/muhib-karim/dsh-warden/releases"><img src="https://img.shields.io/github/downloads/muhib-karim/dsh-warden/total?style=for-the-badge&color=22C55E&label=Total%20Downloads" alt="Total Downloads"></a>
-  <a href="https://github.com/muhib-karim/dsh-warden/releases/latest"><img src="https://img.shields.io/github/v/release/muhib-karim/dsh-warden?style=for-the-badge&color=F6B13E&label=Release" alt="Latest Release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/muhib-karim/dsh-warden?style=for-the-badge&color=A78BFA&label=License" alt="License: MIT"></a>
-  <a href="https://github.com/muhib-karim/dsh-warden/stargazers"><img src="https://img.shields.io/github/stars/muhib-karim/dsh-warden?style=for-the-badge&color=FBBF24&label=Stars" alt="GitHub Stars"></a>
-  <a href="https://github.com/muhib-karim/dsh-warden/network/members"><img src="https://img.shields.io/github/forks/muhib-karim/dsh-warden?style=for-the-badge&color=38BDF8&label=Forks" alt="GitHub Forks"></a>
-  <a href="https://buymeacoffee.com/muhib.karim"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=071222&labelColor=0B192E" alt="Buy Me a Coffee"></a>
+  <a href="https://github.com/muhib-karim/dsh-warden/releases"><img src="docs/badge-total-downloads.svg" alt="Total Downloads"></a>
+  <a href="https://github.com/muhib-karim/dsh-warden/releases/latest"><img src="docs/badge-release.svg" alt="Latest Release"></a>
+  <a href="LICENSE"><img src="docs/badge-license.svg" alt="License: MIT"></a>
+  <a href="https://github.com/muhib-karim/dsh-warden/stargazers"><img src="docs/badge-stars.svg" alt="GitHub Stars"></a>
+  <a href="https://github.com/muhib-karim/dsh-warden/network/members"><img src="docs/badge-forks.svg" alt="GitHub Forks"></a>
+  <a href="https://buymeacoffee.com/muhib.karim"><img src="docs/badge-buy-me-a-coffee.svg" alt="Buy Me a Coffee"></a>
 </p>
 
 **Keeps your self-hosted [DeepSeek Harness](https://github.com/deepseek-ai) alive, lean, and connected.**
