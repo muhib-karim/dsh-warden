@@ -9,7 +9,7 @@
 # dsh-warden
 
 <p align="center">
-  <a href="https://github.com/muhib-karim/dsh-warden/releases"><img src="docs/badge-total-downloads.svg" alt="Total Downloads"></a>
+  <a href="https://github.com/muhib-karim/dsh-warden/releases"><img src="https://badge-service.ai-dev-2024.workers.dev/muhib-karim/dsh-warden.svg" alt="Total Downloads"></a>
   <a href="https://github.com/muhib-karim/dsh-warden/releases/latest"><img src="docs/badge-release.svg" alt="Latest Release"></a>
   <a href="LICENSE"><img src="docs/badge-license.svg" alt="License: MIT"></a>
   <a href="https://github.com/muhib-karim/dsh-warden/stargazers"><img src="docs/badge-stars.svg" alt="GitHub Stars"></a>
